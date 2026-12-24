@@ -530,6 +530,7 @@ QR 的核心是在不确定环境里反复**提出假设、验证信号、解释
 - [QuantVault](https://quantvault.org) - 海外量化求职题库，真题覆盖较广；部分免费，完整内容需订阅
 - [Brainstellar](https://brainstellar.com) - 量化面试脑筋急转弯；优先刷绿皮书
 - [Jane Street Puzzles](https://www.janestreet.com/puzzles/) - 简街（Jane Street）月度谜题，高于面试难度
+- [Mental Math Game](https://z-ax.com/mathgames/) - 免费在线心算计时练习（60 秒一轮，加减乘除、真假判断），适合准备 Optiver、Flow Traders 等做市商的心算测试；无需注册
 
 ### 竞赛
 
